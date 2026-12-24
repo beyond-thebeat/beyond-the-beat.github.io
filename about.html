@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | BEYOND THE BEAT</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root { --navy: #384883; --sky: #b7d0f2; --header-bg: #ebf3fc; --white: #ffffff; --ink: #2b355c; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--ink); background: var(--white); line-height: 1.65; }
+    h1, h2, h3, .brand-title { font-family: 'Montserrat', sans-serif; }
+    nav { background: var(--header-bg); padding: 1.1rem 7%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #d6e4f7; }
+    .logo-wrap { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--navy); }
+    .logo-wrap .brand-title { font-weight: 900; font-size: 1.05rem; line-height: 1.1; }
+    .logo-wrap span { display: block; font-size: 0.8rem; font-weight: 500; color: var(--ink); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 1.4rem; }
+    .nav-links a { color: var(--navy); text-decoration: none; font-weight: 600; font-size: 0.92rem; padding-bottom: 3px; }
+    .nav-links a.active { border-bottom: 3px solid var(--navy); font-weight: 800; }
+
+    .hero { max-width: 1100px; margin: 0 auto; padding: 4.5rem 7%; }
+    .eyebrow { font-size: 0.85rem; font-weight: 800; letter-spacing: 1px; color: var(--navy); margin-bottom: 0.8rem; }
+    .hero h1 { font-size: 3.4rem; font-weight: 900; color: var(--sky); line-height: 1.08; margin-bottom: 1.2rem; }
+    .hero p { max-width: 720px; font-size: 1.1rem; color: var(--navy); margin-bottom: 2rem; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .pill { background: var(--navy); color: var(--white); padding: 0.85rem 1.7rem; border-radius: 999px; font-weight: 700; font-size: 0.9rem; text-decoration: none; box-shadow: 0 4px 0 var(--sky); }
+
+    .sky-section { background: var(--sky); padding: 4.5rem 7%; }
+    .sky-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: center; }
+    .sky-inner h2 { color: var(--navy); font-size: 1.5rem; margin-bottom: 1rem; }
+    .sky-inner p { color: var(--ink); margin-bottom: 1rem; font-size: 1.02rem; }
+
+    .navy-section { background: var(--navy); color: var(--white); padding: 4.5rem 7%; text-align: center; }
+    .navy-section h2 { font-size: 2.3rem; margin-bottom: 0.8rem; }
+    .stat-pills { max-width: 760px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1rem; }
+    .stat-pill { background: var(--sky); color: var(--navy); padding: 1rem 1.8rem; border-radius: 999px; font-weight: 800; font-size: 1.05rem; }
+
+    .section { max-width: 1080px; margin: 0 auto; padding: 4.5rem 7%; }
+    .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+    .work-card { background: var(--header-bg); border: 2px solid var(--sky); border-radius: 20px; padding: 2rem; }
+    .work-card h3 { color: var(--navy); margin-bottom: 0.6rem; }
+
+    .roadmap-band { background: var(--sky); padding: 4.5rem 7%; }
+    .roadmap-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 3rem; align-items: start; }
+    .roadmap-inner h2 { font-size: 2.6rem; font-weight: 900; color: var(--navy); line-height: 1.1; }
+    .roadmap-item { margin-bottom: 1.6rem; }
+    .roadmap-item h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 0.3rem; }
+
+    .cta-band { background: var(--navy); color: var(--white); padding: 4.5rem 7%; text-align: center; }
+    .cta-grid { max-width: 1080px; margin: 2.2rem auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem; }
+    .white-card { background: var(--white); color: var(--navy); border-radius: 22px; padding: 2rem; }
+    footer { background: #111827; color: #fff; text-align: center; padding: 1.2rem; font-size: 0.85rem; }
+    @media (max-width: 820px) { .sky-inner, .roadmap-inner { grid-template-columns: 1fr; } nav { flex-direction: column; gap: 0.8rem; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo-wrap">
+      <svg width="42" height="42" viewBox="0 0 100 100">
+        <circle cx="50" cy="28" r="22" fill="#384883"/><circle cx="50" cy="72" r="22" fill="#384883"/>
+        <circle cx="28" cy="50" r="22" fill="#384883"/><circle cx="72" cy="50" r="22" fill="#384883"/>
+        <circle cx="50" cy="34" r="14" fill="#b7d0f2"/><circle cx="50" cy="66" r="14" fill="#b7d0f2"/>
+        <circle cx="34" cy="50" r="14" fill="#b7d0f2"/><circle cx="66" cy="50" r="14" fill="#b7d0f2"/>
+      </svg>
+      <div><div class="brand-title">BEYOND THE BEAT</div><span>Every Beat Matters</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="about.html" class="active">About</a>
+      <a href="science.html">The Science/Research</a>
+      <a href="https://canva.site" target="_blank">Interactive Lab ↗</a>
+      <a href="resources.html">For You/Resources</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">ABOUT BEYOND THE BEAT • 🏆 1ST PLACE HEARTWISE SUMMIT</div>
+    <h1>What Is<br>Beyond The Beat?</h1>
+    <p>Beyond the Beat is a youth-led heart health initiative created by Grade 10 students <strong>Aikam Mann</strong> and <strong>Sheia Sunil</strong> in North Delta, BC. We combine local student research, interactive nutrition tools, and school workshops to help youth understand what is really inside energy drinks—before daily habits impact their long-term heart health.</p>
+    <div class="pill-row">
+      <a href="#survey" class="pill">60+ Local Students Surveyed</a>
+      <a href="https://canva.site" target="_blank" class="pill">Interactive Learning &amp; Quiz Hub ↗</a>
+      <a href="#work" class="pill">Elementary School Workshops</a>
+    </div>
+  </header>
+
+  <section class="sky-section">
+    <div class="sky-inner">
+      <div style="text-align:center;">
+        <svg width="240" height="240" viewBox="0 0 200 200">
+          <circle cx="100" cy="56" r="46" fill="#384883"/><circle cx="100" cy="144" r="46" fill="#384883"/>
+          <circle cx="56" cy="100" r="46" fill="#384883"/><circle cx="144" cy="100" r="46" fill="#384883"/>
+          <circle cx="100" cy="66" r="36" fill="#b7d0f2"/><circle cx="100" cy="134" r="36" fill="#b7d0f2"/>
+          <circle cx="66" cy="100" r="36" fill="#b7d0f2"/><circle cx="134" cy="100" r="36" fill="#b7d0f2"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Why We Started</h2>
+        <p>Every day at our school and around our community, we saw peers grabbing high-caffeine energy drinks before class, before workouts, and late at night—often without realizing what is actually inside the can.</p>
+        <p><strong>Beyond the Beat</strong> was founded by Grade 10 students <strong>Aikam and Sheia</strong> to change that. Instead of lecturing youth, we meet them where they are—combining local student research, an interactive <strong>Label Decoder</strong>, and hands-on elementary school workshops to turn everyday curiosity into lifelong heart-healthy habits.</p>
+        <p>This isn’t just a small project for us—it is a community movement we are building and growing right here in North Delta.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="survey" class="navy-section">
+    <h2>What Local Students Told Us</h2>
+    <p style="max-width:680px; margin:0 auto;">Before building our tools, we surveyed <strong>60+ North Delta students</strong> anonymously to understand real youth caffeine habits:</p>
+    <div class="stat-pills">
+      <div class="stat-pill">26.8% reach for caffeine to study or stay awake.</div>
+      <div class="stat-pill">22.2% drink it with no specific reason (“just because”).</div>
+      <div class="stat-pill">24.1% consume it before the gym, lifting, or sports.</div>
+    </div>
+    <p style="max-width:680px; margin:0 auto; font-size:0.95rem; color:#dbeafe;">Because youth grab energy drinks right before workouts and study sessions, we are placing QR codes and informational posters directly at school study areas and local recreation centres.</p>
+  </section>
+
+  <section id="work" class="section">
+    <h2 style="color:var(--navy); font-size:2.3rem;">Our Work So Far</h2>
+    <div class="work-grid">
+      <div class="work-card">
+        <h3>In School — Research Paper &amp; SFU Review</h3>
+        <p>Completed an anonymous 10-question pilot survey across <strong>60+ local students</strong> and authored our 14-page student Research Paper (reviewed by SFU professor Dr. Kamill Prondzynski) examining caffeine’s impact on developing hearts and sleep.</p>
+      </div>
+      <div class="work-card">
+        <h3>In The Community — Grade 7 Workshops</h3>
+        <p>Taught <strong>60+ local Grade 7 students</strong> through fill-in-the-blank notes, hands-on 14-tsp sugar visual demos, pre- vs. post-workshop knowledge checks, and interactive label decoding—earning 1st Place at the HeartWise Youth Innovation Summit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="roadmap-band">
+    <div class="roadmap-inner">
+      <h2>OUR GOALS &amp; FUTURE ROADMAP</h2>
+      <div>
+        <div class="roadmap-item">
+          <h3>January 2027 (Community Rollout):</h3>
+          <p>Place weather-resistant, bold, eye-catching informational posters at Sungod Recreation Centre, North Delta Recreation Centre, local libraries, and school/gym entrances, while continuing to host interactive workshops.</p>
+        </div>
+        <div class="roadmap-item">
+          <h3>February 2027 (Heart Month &amp; 4-Week Program Expansion):</h3>
+          <p>Partner with local elementary schools and daycares to run our <strong>4-week heart-health workshops</strong> and Valentine’s Day Heart Month campaign, alongside local healthcare professionals.</p>
+        </div>
+        <div class="roadmap-item">
+          <h3>In The Future (Phase 2 &amp; Phase 3):</h3>
+          <p>Beyond our Phase 1 focus on caffeine and stimulants, we are expanding our research, interactive tools, and youth-led workshops into <strong>Phase 2 (chronic teen stress and sleep recovery)</strong> and <strong>Phase 3 (youth movement and heart muscle strength)</strong> across BC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <h2>Bring Beyond the Beat to Your School or Community</h2>
+    <div class="cta-grid">
+      <div class="white-card"><h3>Take Our 1-Minute Survey</h3><p>Help us expand our North Delta youth heart-health dataset.</p></div>
+      <div class="white-card"><h3>Request Informational Posters</h3><p>Display our bold posters in your school hallway, weight room, library, or rec centre.</p></div>
+      <div class="white-card"><h3>Try the Label Decoder</h3><p>Check what is actually inside your favourite drink before your next workout or study session.</p></div>
+    </div>
+    <a href="resources.html" class="pill" style="background:var(--sky); color:var(--navy);">Explore Resources</a>
+  </section>
+
+  <footer>Beyond the Beat • Youth-Led Heart Health in North Delta, BC • beyondthebeat0@gmail.com • @beyondthebeat00</footer>
+</body>
+</html>
